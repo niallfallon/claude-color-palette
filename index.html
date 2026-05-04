@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Palette</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Color Palette</h1>
+            <p class="subtitle">Add up to 16 colors</p>
+        </header>
+
+        <section class="controls">
+            <label for="color-picker" class="picker-label">
+                <input type="color" id="color-picker" value="#3b82f6">
+                <span class="swatch-preview" id="swatch-preview"></span>
+                <span id="hex-display">#3B82F6</span>
+            </label>
+            <button id="add-btn">Add to palette</button>
+            <button id="clear-btn" class="secondary">Clear all</button>
+        </section>
+
+        <p class="counter"><span id="count">0</span> / 16</p>
+
+        <section class="palette" id="palette" aria-label="Color palette">
+        </section>
+
+        <p class="hint" id="hint">Pick a color and click "Add to palette".</p>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
